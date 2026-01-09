@@ -3,4 +3,4 @@ nums = [8, 7, 6, 5, 8]
 m = max(nums)
 nums.remove(m)
 
-print(max(nums) if nums else -1)
+print((nums) if nums else -1)
